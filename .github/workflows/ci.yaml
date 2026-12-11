@@ -54,13 +54,11 @@ jobs:
         coverage: [ 'none' ]
         symfony-versions:
           - '5.4.*'
-          - '6.0.*'
-          - '6.1.*'
-          - '6.2.*'
-          - '7.0.*'
+          - '6.4.*'
+          - '7.4.*'
         exclude:
           - php: '8.1'
-            symfony-versions: '7.0.*'
+            symfony-versions: '7.4.*'
         include:
           - description: 'Minimal PHP 8.1'
             php: '8.1'
